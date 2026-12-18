@@ -1,8 +1,55 @@
 <!DOCTYPE html>
 <html manifest="wobkot.manifest">
 <head>
-<title>PS4 [5.05] 7.00 - 14.02 FW GoldHEN Host by TX_1</title>
-<link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<title>TX_1</title>
+<style>
+  body {
+    background-color: #0b0906;
+    background-image: 
+      radial-gradient(circle at top, #2c210e 0%, #0b0906 75%),
+      repeating-linear-gradient(45deg, rgba(212, 175, 55, 0.04) 0px, rgba(212, 175, 55, 0.04) 2px, transparent 2px, transparent 12px);
+    color: #f4d06f;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 25px;
+    min-height: 92vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 4px double #d4af37;
+    box-sizing: border-box;
+  }
+  h1 {
+    color: #ffd700;
+    text-shadow: 0 0 12px rgba(212, 175, 55, 0.6);
+    letter-spacing: 3px;
+    margin: 10px 0;
+  }
+  .pharaoh-divider {
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #d4af37, #ffd700, #d4af37, transparent);
+    border: none;
+    margin: 15px auto;
+    width: 80%;
+  }
+  #msgs {
+    font-size: 32px;
+    color: #fff2cc;
+    text-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+    margin: auto 0;
+    padding: 20px;
+    border-top: 1px solid rgba(212, 175, 55, 0.3);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+  }
+  .footer {
+    font-size: 24px;
+    color: #d4af37;
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+  }
+</style>
 </head>
 <body>
 <script>
@@ -14,10 +61,18 @@ window.applicationCache.oncached=function(e){DisplayCacheProgress();};
 window.applicationCache.onupdateready=function(e){DisplayCacheProgress();};
 window.applicationCache.onerror=function(e){window.msgs.innerHTML="Error Installing Cache! - Clear and Re-Open Your Browser ...";};
 </script>
-<h1>PS4 [5.05] 7.00 - 14.02 FW GoldHEN Host by TX_1</h1>
-<hr>
-<br>
-<h1 id=msgs style="font-size: 30px;margin-top: 77px;margin-bottom: 455px;">Starting Cache Installation...</h1>
-<h1 style="margin-top: 43px;">Special Thanks to:<a href="https://twitter.com/_AlAzif" style="color: #f31414;margin-left: 10px;margin-right: 10px;">@_AlAzif</a>ChendoChap<a href="https://x.com/Kameleonre_" style="color: #f31414;margin-left: 10px;margin-right: 10px;">@Kameleonre_</a>SiSTR0 Abc ...</h1>
+
+<div>
+  <h1>𓂀 TX_1 𓂀</h1>
+  <hr class="pharaoh-divider">
+</div>
+
+<h1 id="msgs">Starting Cache Installation...</h1>
+
+<div class="footer">
+  <hr class="pharaoh-divider">
+  <span>𓆣 TX_1 𓆣</span>
+</div>
+
 </body>
 </html>
